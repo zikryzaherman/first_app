@@ -1,5 +1,6 @@
 import "package:flutter/material.dart";
-import "package:first_app/block.dart";
+import "package:first_app/component/block.dart";
+import "package:first_app/component/mood_selector.dart";
 
 class HomePage extends StatelessWidget {
   const HomePage({super.key, required this.isDarkMode, required this.onToggleTheme});
@@ -114,6 +115,8 @@ class HomePage extends StatelessWidget {
                     ],
                   ), // Row
                 ), // Padding
+                const SizedBox(height: 20),
+                const MoodSelector(),
               ],
             ), // Column
           ), // Center
